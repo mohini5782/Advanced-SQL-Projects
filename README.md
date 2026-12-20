@@ -26,7 +26,7 @@ analytical SQL queries, and data-driven insights.
 
 | Project | Domain | Database | Key Concepts |
 |---------|--------|----------|--------------|
-| [RSVP Movies Analysis](./RSVP-Movies-Analysis/) | Entertainment | MySQL | CTEs, Window Functions, Joins, Ranking, Weighted Aggregation |
+| [RSVP Movies Analysis] (https://github.com/mohini5782/Advanced-SQL-Projects/tree/main/RSVP-Movies-SQL) | Entertainment | MySQL | CTEs, Window Functions, Joins, Ranking, Weighted Aggregation |
 
 ## Project 01 — RSVP Movies Analysis
 
@@ -42,7 +42,7 @@ engagement, production companies, and casting opportunities.
 - Performed data quality checks and missing value analysis.
 - Generated business recommendations using analytical SQL queries.
 
-[Explore Project](./RSVP-Movies-Analysis/)
+[Explore Project](https://github.com/mohini5782/Advanced-SQL-Projects/tree/main/RSVP-Movies-SQL)
 
 ## Repository Organization
 
